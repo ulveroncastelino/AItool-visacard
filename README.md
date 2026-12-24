@@ -1,5 +1,6 @@
 # Claude 怎么充值？2026 年 12 月 Claude Pro、Max、Ultra 订阅与 API 充值指南｜KJCARD 虚拟信用卡
 
+
 Claude 逐渐成为程序开发、AI 内容创作、跨境电商、独立站运营以及自动化办公的重要工具。不少用户在升级 Claude Pro、使用 Claude Code 或购买 Claude API 额度时，遇到银行卡不受支持、付款失败、余额不足和自动续费失败等问题。
 
 如果你具备 Anthropic 服务使用资格，又需要管理海外线上支付预算，**KJCARD 虚拟信用卡**可以作为备选支付工具之一。根据平台此前的介绍，KJCARD 提供 Visa／Mastercard 虚拟卡、数字资产充值及线上卡片管理服务；具体功能与卡片适用范围请在开卡前确认。
